@@ -1,0 +1,6 @@
+{
+  "name": "Cápsulas de Autor — Chá e Café Gourmet",
+  "description": "Aprende a fazer cápsulas de chá e café gourmet sem açúcar, prontas para oferecer ou vender em 24 horas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
